@@ -18,8 +18,8 @@ In this section, we will take a look at linux shell in detail.
 
   #### What is a shell?
 
-  - Linux shell is a program that allows text based interaction between the user and the operating system, this interaction is carried out by typing commands into the interface and receving the response in the same way.
-  - The Linux shell is a powerful tool with which you can navigate between different locations within the system, however when you login to the shell the very first directory you were take into is your home directory.
+  - Linux shell is a program that allows text based interaction between the user and the operating system. This interaction is carried out by typing commands into the interface and receving the response in the same way.
+  - The Linux shell is a powerful tool with which you can navigate between different locations within the system.  When you login to the shell, the very first directory you were taken into is your home directory.
 
 #### The Home Directory
 
@@ -27,12 +27,12 @@ In this section, we will take a look at linux shell in detail.
  
 - A user **`michael`** home directory created under **`/home/michael`**, where **`/home`** is a system created home directory that contains the home directories for almost all users in the linux system. 
 - The name of the home directory is by default identical to the name of the user, hence **`michael's`** home directory is **`/home/michael`**.
-- Remember the home directory is unique for each user. Another user called **`allen`** will have a different home directory which by default created under **`/home/allen`**.
+- Remember the home directory is unique for each user. Another user called **`allen`** will have a different home directory, which is by default created under **`/home/allen`**.
 
   ##### Why do we need a home directoy?
   - The home directory allows users to store their personal data in the form of files and directories
   - Each user in the system gets their own unique home directory with complete access to it (to be able to save, retreive , delete data).
-  - Think of it as a dedicated locker assign to you in which you can store or retreive items.
+  - Think of it as a dedicated locker assigned to you in which you can store or retreive items.
   - Other users can't access your files and folders with in your home directory (only you can).
 
 **Note** : The representation of the home directory is represented as by the `~ (tilde symbol).`
@@ -60,7 +60,7 @@ In this section, we will take a look at linux shell in detail.
   ```
                           $ uptime 
   ```
-- A command can also have options that modify its behaviour in some predetermine way. The option also sometime referred to as a switch or a flag 
+- A command can also have options that modify its behaviour in some predetermined way. The option is also referred to as a switch or a flag 
   - **`For example`**: To print a same word `hello` but without a trailing line, use **`echo`** command with **`-n`** flag.
   ```
                           $ echo -n hello
@@ -72,10 +72,10 @@ In this section, we will take a look at linux shell in detail.
 
 Command types in linux can be generally categorized in two types
  1. Internal or Built-in Commands 
-    - Internal commands are part of the shell itself. It come bundled with it, there are in total about 30 such commands
+    - Internal commands are part of the shell itself. They come bundled with it. There are in total about 30 such commands
     - **`For example`**: echo, cd, pwd, set e.t.c.
  1. External Commands
-    - External commands on the other hand are binary programs or scripts which are usually located in distinct files in the system. They either come with pre-install with the distribution package manager or can be created or installed by the user
+    - External commands on the other hand are binary programs or scripts which are usually located in distinct files in the system. They either come pre-installed with the distribution package manager or can be created or installed by the user
     - **`For Example`**: mv, date, uptime, cp e.t.c.
     
 To determine a command is internal or external, use **`type`** command
